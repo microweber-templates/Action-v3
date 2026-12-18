@@ -1,0 +1,11 @@
+{
+    "name": "Action",
+    "alias": "action",
+    "description": "Action — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Action\\Providers\\ActionTemplateServiceProvider"
+    ],
+    "files": []
+}
