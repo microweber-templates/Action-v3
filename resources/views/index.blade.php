@@ -277,15 +277,26 @@
         overflow: hidden;
         clip: rect(0 0 0 0);
     }
-    .dm-say {
-        display: none;
-    }
-    #dm-say-1:checked ~ .dm-say-1,
-    #dm-say-2:checked ~ .dm-say-2 {
+    .dm-say-1 {
         display: grid;
         grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
         gap: 32px;
         align-items: center;
+    }
+    .dm-say-2,
+    .dm-say-clone {
+        display: grid;
+        grid-template-columns: 432px minmax(180px, 280px);
+        gap: 28px;
+        align-items: center;
+        margin-top: 36px;
+    }
+    .dm-say-2 .dm-shot,
+    .dm-say-clone .dm-shot {
+        width: 432px;
+        height: 500px;
+        max-width: none;
+        object-fit: cover;
     }
     .dm-say-nav {
         display: flex;
@@ -485,15 +496,56 @@
         .dm-chart {
             display: none;
         }
-        #dm-say-1:checked ~ .dm-say-1,
-        #dm-say-2:checked ~ .dm-say-2 {
+        #service .dm-shot {
+            width: 307px;
+            height: 259px;
+            object-fit: cover;
+        }
+        .dm-specialist-visual > .dm-shot {
+            width: 251px;
+            height: 278px;
+            object-fit: cover;
+        }
+        .dm-say-1,
+        .dm-say-2,
+        .dm-say-clone {
             grid-template-columns: 1fr;
+        }
+        .dm-say-2 .dm-shot,
+        .dm-say-clone .dm-shot {
+            width: 266px;
+            height: 500px;
+            max-width: 100%;
         }
         .dm-cta {
             padding: 36px 22px;
         }
         .dm-contact {
             margin-top: 18px;
+        }
+    }
+    @media (min-width: 992px) {
+        #service .dm-shot {
+            width: 356px;
+            height: 553px;
+            object-fit: cover;
+        }
+        .dm-specialist-visual {
+            width: 432px;
+            min-height: 1166px;
+            margin-left: auto;
+        }
+        .dm-specialist-visual > .dm-shot {
+            width: 432px;
+            height: 1166px;
+            object-fit: cover;
+        }
+        .dm-chart {
+            width: 428px;
+            height: 402px;
+            left: -147px;
+            top: 896px;
+            bottom: auto;
         }
     }
 </style>
@@ -726,6 +778,16 @@
                             <h3>Save Time Managing Social Media For Business</h3>
                             <p>There are many variations passages of Lorem Ipsum available, but the majority have suffered alteratiomn in some form, by injected or randomised. words which don't look even slightly believable if you are going to use</p>
                             <p class="dm-person">Mr Dominic Torres</p>
+                            <p class="dm-role">UI/UX Designer</p>
+                        </article>
+                    </div>
+                    <div class="dm-say dm-say-clone">
+                        <img class="dm-shot" src="{{ template_asset('img/agency/quote-mohammed.jpg') }}" alt="">
+                        <article class="dm-quote">
+                            <div class="dm-stars" aria-hidden="true">★★★★★</div>
+                            <h3>Save Time Managing Social Media For Business</h3>
+                            <p>There are many variations passages of Lorem Ipsum available, but the majority have suffered alteratiomn in some form, by injected or randomised. words which don't look even slightly believable if you are going to use</p>
+                            <p class="dm-person">Mohammed Fahim</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
                     </div>
