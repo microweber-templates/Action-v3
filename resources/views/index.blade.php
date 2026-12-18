@@ -119,6 +119,17 @@
         background: #000;
         color: #fff;
         margin-right: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        white-space: normal;
+        box-sizing: border-box;
+        width: 157px;
+        min-height: 70px;
+        font-size: 18px;
+        line-height: 18px;
+        padding: 0.9em 2em;
     }
     .dm-btn:hover {
         background: #ff5670;
@@ -148,7 +159,7 @@
         display: block;
     }
     .dm-hero-photos img {
-        height: 230px;
+        height: auto;
     }
     .dm-stats {
         display: grid;
@@ -244,7 +255,55 @@
         margin-bottom: 12px;
     }
     .dm-shot {
-        height: 320px;
+        height: auto;
+    }
+    .dm-specialist-visual {
+        position: relative;
+    }
+    .dm-chart {
+        position: absolute;
+        width: 46%;
+        height: auto;
+        left: -6%;
+        bottom: -8%;
+    }
+    .dm-says {
+        position: relative;
+    }
+    .dm-says > input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+    }
+    .dm-say {
+        display: none;
+    }
+    #dm-say-1:checked ~ .dm-say-1,
+    #dm-say-2:checked ~ .dm-say-2 {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 32px;
+        align-items: center;
+    }
+    .dm-say-nav {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+    }
+    .dm-say-nav label {
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ffa028;
+        border-radius: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffa028;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
     }
     .dm-service {
         display: grid;
@@ -324,7 +383,7 @@
         gap: 18px;
     }
     .dm-blog-photos img {
-        height: 210px;
+        height: auto;
     }
     .dm-cta-wrap {
         padding: 10px 0 72px;
@@ -423,6 +482,13 @@
         .dm-stat {
             margin-top: 16px;
         }
+        .dm-chart {
+            display: none;
+        }
+        #dm-say-1:checked ~ .dm-say-1,
+        #dm-say-2:checked ~ .dm-say-2 {
+            grid-template-columns: 1fr;
+        }
         .dm-cta {
             padding: 36px 22px;
         }
@@ -469,9 +535,9 @@
                     </div>
                 </div>
                 <div class="dm-hero-photos">
-                    <img src="{{ template_asset('img/agency/hero-desk.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/agency/hero-collab.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/agency/hero-review.jpg') }}" alt="">
+                    <img src="{{ template_asset('img/agency/hero-1.png') }}" alt="">
+                    <img src="{{ template_asset('img/agency/hero-2.png') }}" alt="">
+                    <img src="{{ template_asset('img/agency/hero-3.png') }}" alt="">
                 </div>
                 <div class="dm-stats">
                     <div class="dm-stat dm-stat-blue">
@@ -552,7 +618,7 @@
                     <div class="col-lg-6">
                         <h2>Our Best Service</h2>
                         <p class="dm-muted">We present the best digital marketing service carried out professionally</p>
-                        <img class="dm-shot" src="{{ template_asset('img/agency/service-keys.jpg') }}" alt="">
+                        <img class="dm-shot" src="{{ template_asset('img/agency/service-keyboard.png') }}" alt="">
                     </div>
                     <div class="col-lg-6">
                         <article class="dm-service">
@@ -628,7 +694,10 @@
                         </div>
                     </div>
                     <div class="col-lg-6">
-                        <img class="dm-shot" src="{{ template_asset('img/agency/specialist.jpg') }}" alt="">
+                        <div class="dm-specialist-visual">
+                            <img class="dm-shot" src="{{ template_asset('img/agency/specialist-laptop.png') }}" alt="">
+                            <img class="dm-chart" src="{{ template_asset('img/agency/specialist-chart.png') }}" alt="">
+                        </div>
                     </div>
                 </div>
             </div>
@@ -637,11 +706,11 @@
         <section class="dm-block" style="padding-top: 20px;">
             <div class="container">
                 <h2>Don't Believe<br>Me Check Client Says</h2>
-                <div class="row gy-4 align-items-center">
-                    <div class="col-lg-5">
-                        <img class="dm-shot" src="{{ template_asset('img/agency/quote-team.jpg') }}" alt="">
-                    </div>
-                    <div class="col-lg-7">
+                <div class="dm-says">
+                    <input type="radio" name="dm-say" id="dm-say-1" checked>
+                    <input type="radio" name="dm-say" id="dm-say-2">
+                    <div class="dm-say dm-say-1">
+                        <img class="dm-shot" src="{{ template_asset('img/agency/quote-mohammed.jpg') }}" alt="">
                         <article class="dm-quote">
                             <div class="dm-stars" aria-hidden="true">★★★★★</div>
                             <h3>Save Time Managing Social Media For Business</h3>
@@ -649,6 +718,9 @@
                             <p class="dm-person">Mohammed Fahim</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
+                    </div>
+                    <div class="dm-say dm-say-2">
+                        <img class="dm-shot" src="{{ template_asset('img/agency/quote-dominic.jpg') }}" alt="">
                         <article class="dm-quote">
                             <div class="dm-stars" aria-hidden="true">★★★★★</div>
                             <h3>Save Time Managing Social Media For Business</h3>
@@ -656,6 +728,10 @@
                             <p class="dm-person">Mr Dominic Torres</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
+                    </div>
+                    <div class="dm-say-nav">
+                        <label for="dm-say-1">‹</label>
+                        <label for="dm-say-2">›</label>
                     </div>
                 </div>
             </div>
@@ -681,8 +757,8 @@
                     </div>
                     <div class="col-lg-5">
                         <div class="dm-blog-photos">
-                            <img src="{{ template_asset('img/agency/blog-standup.jpg') }}" alt="">
-                            <img src="{{ template_asset('img/agency/blog-table.jpg') }}" alt="">
+                            <img src="{{ template_asset('img/agency/blog-recording.jpg') }}" alt="">
+                            <img src="{{ template_asset('img/agency/blog-campaign.jpg') }}" alt="">
                         </div>
                     </div>
                 </div>
