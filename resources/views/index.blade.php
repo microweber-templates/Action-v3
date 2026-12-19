@@ -1,6 +1,7 @@
 @extends('templates.base::layouts.master')
 
 @section('head')
+<link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 <style>
     body.Action .navigation-holder,
     body.Action #footer-layout,
@@ -77,6 +78,9 @@
         color: #111;
         font-weight: 700;
         font-size: 15px;
+    }
+    .dm-menu {
+        display: none;
     }
     .dm-signup,
     .dm-btn,
@@ -475,16 +479,94 @@
         font-size: 13px;
     }
     @media (max-width: 991px) {
-        .dm-header-bar,
         .dm-cta,
         .dm-hero-photos,
         .dm-stats {
             display: block;
         }
-        .dm-nav,
-        .dm-tools {
+        .dm-header {
+            border-bottom: 0;
+        }
+        .dm-header-bar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
             justify-content: flex-start;
+            gap: 0;
+            min-height: 0;
+            padding: 22px 0 16px;
+        }
+        .dm-wordmark {
+            display: block;
+            padding: 5px 0;
+            line-height: 22px;
+            letter-spacing: 0.7px;
+            color: #000;
+        }
+        .dm-header nav,
+        .dm-nav {
+            display: none;
+            margin: 0;
+        }
+        .dm-header.is-open nav {
+            display: block;
             margin-top: 12px;
+        }
+        .dm-header.is-open .dm-nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .dm-tools {
+            justify-content: center;
+            margin-top: 12px;
+        }
+        .dm-login {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 23px;
+            color: #000;
+        }
+        .dm-header .dm-signup {
+            width: 157px;
+            height: 58px;
+            padding: 0;
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 20px;
+            border-radius: 0;
+            border: 1px solid #ff5670;
+            box-sizing: border-box;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .dm-menu {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 49px;
+            margin-top: 16px;
+            padding: 0;
+            border: 1px solid #ff5670;
+            border-radius: 0;
+            background: transparent;
+            box-sizing: border-box;
+            cursor: pointer;
+            line-height: 1;
+        }
+        .dm-menu .mdi,
+        .dm-menu .mdi:before {
+            font-family: "Material Design Icons";
+            font-size: 24px;
+            line-height: 24px;
+            width: 24px;
+            height: 24px;
+            color: #ff5670;
+            font-style: normal;
+            font-weight: normal;
         }
         .dm-hero h1 {
             font-size: 36px;
@@ -570,6 +652,9 @@
                         <a class="dm-login" href="#signup">Log In</a>
                         <a class="dm-signup" id="signup" href="#analysis">Sign Up</a>
                     </div>
+                    <button class="dm-menu" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="var h=this.closest('.dm-header'); h.classList.toggle('is-open'); this.setAttribute('aria-expanded', h.classList.contains('is-open') ? 'true' : 'false');">
+                        <span class="mdi mdi-text" aria-hidden="true"></span>
+                    </button>
                 </div>
             </div>
         </header>
