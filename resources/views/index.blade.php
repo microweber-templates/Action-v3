@@ -630,6 +630,23 @@
             bottom: auto;
         }
     }
+/* mw-menu-close */
+.dm-header.is-open .dm-menu { position: relative; }
+.dm-header.is-open .dm-menu span { visibility: hidden; }
+.dm-header.is-open .dm-menu::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5670;
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
+
 </style>
 @endsection
 
@@ -970,5 +987,41 @@
             </div>
         </footer>
     </div>
+
+<script>
+/* mw-menu-close */
+(function () {
+    var root = document.querySelector('.dm-header');
+    var btn = document.querySelector('.dm-menu');
+    var nav = document.querySelector('.dm-nav');
+    if (!root || !nav) return;
+    function isOpen() { return root.classList.contains('is-open'); }
+    function closeMenu() {
+        root.classList.remove('is-open');
+        if (btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', 'Menu');
+        }
+    }
+    root.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+        if (!isOpen()) return;
+        if (root.contains(event.target)) return;
+        closeMenu();
+    });
+    if (btn) {
+        btn.addEventListener('click', function () {
+            var open = isOpen();
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+        });
+    }
+})();
+</script>
 
 @endsection
