@@ -651,6 +651,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
     <div class="dm-page" id="top">
         <header class="dm-header">
@@ -1024,4 +1025,5 @@
 })();
 </script>
 
+</div>
 @endsection
