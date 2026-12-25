@@ -697,23 +697,23 @@
                 <div class="dm-stats">
                     <div class="dm-stat dm-stat-blue">
                         <h3>99%</h3>
-                        <span>Client retetion</span>
-                        <p>100% satisfy clients in Our Work</p>
+                        <span>Client retention</span>
+                        <p>Clients who stay with us year after year</p>
                     </div>
                     <div class="dm-stat dm-stat-pink">
                         <h3>12+</h3>
                         <span>Years of experience</span>
-                        <p>The world wide best experience</p>
+                        <p>Working with brands around the world</p>
                     </div>
                     <div class="dm-stat dm-stat-gold">
                         <h3>80+</h3>
                         <span>Professionals</span>
-                        <p>Best and professional our work</p>
+                        <p>Designers, developers and strategists</p>
                     </div>
                     <div class="dm-stat dm-stat-black">
                         <h3>60M</h3>
                         <span>Project done</span>
-                        <p>99% succesfully all Project done</p>
+                        <p>Projects delivered on time and on budget</p>
                     </div>
                 </div>
             </div>
@@ -729,7 +729,7 @@
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.4 6.3 6.7.4-5.2 4.2 1.8 6.5L12 16.8 6.3 20l1.8-6.5L2.9 9.3l6.7-.4L12 2.6z"/></svg>
                             </div>
                             <h3>Best Technology Tools</h3>
-                            <p>Finding the perfect learning tool for Flash is a daunting task to any novice web developer. One can find help in a number of ways through books, friends and private tutors.</p>
+                            <p>We use a modern, proven toolset so your campaigns launch faster and scale without friction.</p>
                             <a class="dm-more" style="color:#3641b7;" href="#service">Know More <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
                         </article>
                     </div>
@@ -739,7 +739,7 @@
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-14h-7l0-6z"/></svg>
                             </div>
                             <h3>Fast &amp; Responsive Result</h3>
-                            <p>Finding the perfect learning tool for Flash is a daunting task to any novice web developer. One can find help in a number of ways through books, friends and private tutors.</p>
+                            <p>Websites and landing pages that load quickly and look great on every screen.</p>
                             <a class="dm-more" style="color:#ff5670;" href="#service">Know More <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
                         </article>
                     </div>
@@ -749,7 +749,7 @@
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h1zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>
                             </div>
                             <h3>Data Security Guarantee</h3>
-                            <p>Finding the perfect learning tool for Flash is a daunting task to any novice web developer. One can find help in a number of ways through books, friends and private tutors.</p>
+                            <p>Your data is encrypted, backed up daily and never shared with third parties.</p>
                             <a class="dm-more" style="color:#fdb400;" href="#service">Know More <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
                         </article>
                     </div>
@@ -759,7 +759,7 @@
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h7l2 2h3a2 2 0 0 1 2 2v2H4V7zm0 4h18v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6z"/></svg>
                             </div>
                             <h3>More Flexible Pricing</h3>
-                            <p>Finding the perfect learning tool for Flash is a daunting task to any novice web developer. One can find help in a number of ways through books, friends and private tutors.</p>
+                            <p>Simple plans that grow with you. Pay only for the services you actually need.</p>
                             <a class="dm-more" style="color:#222;" href="#service">Know More <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
                         </article>
                     </div>
@@ -818,15 +818,15 @@
             <div class="container">
                 <div class="row align-items-center gy-4">
                     <div class="col-lg-6">
-                        <h2>Specialist In Avoiding Clients<br>On Financial Challenges</h2>
-                        <p class="dm-muted">We are idea generators, goal seekers, challenge-thirty professionals, creators of unique internet projects, We deliver uncover.</p>
+                        <h2>Specialists In Guiding Clients<br>Through Growth Challenges</h2>
+                        <p class="dm-muted">We are idea generators, goal seekers, challenge-hungry professionals, creators of unique internet projects.</p>
                         <div class="dm-step">
                             <div class="dm-icon" style="background:#fff3e6; color:#ffa028; width:48px; height:48px; flex:0 0 48px;">
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h5v-2h-4V6h-2v7z"/></svg>
                             </div>
                             <div>
                                 <h3>First Working Process</h3>
-                                <p>We are idea generators, goal seekers, challenge-thirty professionals, creators of unique internet project</p>
+                                <p>We are idea generators, goal seekers, challenge-hungry professionals, creators of unique internet project</p>
                             </div>
                         </div>
                         <div class="dm-step">
@@ -835,7 +835,7 @@
                             </div>
                             <div>
                                 <h3>Dedicated Team</h3>
-                                <p>We are idea generators, goal seekers, challenge-thirty professionals, creators of unique internet project</p>
+                                <p>We are idea generators, goal seekers, challenge-hungry professionals, creators of unique internet project</p>
                             </div>
                         </div>
                         <div class="dm-step">
@@ -844,7 +844,7 @@
                             </div>
                             <div>
                                 <h3>24/7 Hours Support</h3>
-                                <p>We are idea generators, goal seekers, challenge-thirty professionals, creators of unique internet project</p>
+                                <p>We are idea generators, goal seekers, challenge-hungry professionals, creators of unique internet project</p>
                             </div>
                         </div>
                     </div>
@@ -869,7 +869,7 @@
                         <article class="dm-quote">
                             <div class="dm-stars" aria-hidden="true">★★★★★</div>
                             <h3>Save Time Managing Social Media For Business</h3>
-                            <p>There are many variations passages of Lorem Ipsum available, but the majority have suffered alteratiomn in some form, by injected or randomised. words which don't look even slightly believable if you are going to use</p>
+                            <p>The team took over our social channels and we got our evenings back. Engagement is up, the reporting is clear and every campaign has paid for itself.</p>
                             <p class="dm-person">Mohammed Fahim</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
@@ -879,7 +879,7 @@
                         <article class="dm-quote">
                             <div class="dm-stars" aria-hidden="true">★★★★★</div>
                             <h3>Save Time Managing Social Media For Business</h3>
-                            <p>There are many variations passages of Lorem Ipsum available, but the majority have suffered alteratiomn in some form, by injected or randomised. words which don't look even slightly believable if you are going to use</p>
+                            <p>Scheduling, content and analytics in one place. We reach more customers with half the effort, and the support team answers within the hour.</p>
                             <p class="dm-person">Mr Dominic Torres</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
@@ -889,7 +889,7 @@
                         <article class="dm-quote">
                             <div class="dm-stars" aria-hidden="true">★★★★★</div>
                             <h3>Save Time Managing Social Media For Business</h3>
-                            <p>There are many variations passages of Lorem Ipsum available, but the majority have suffered alteratiomn in some form, by injected or randomised. words which don't look even slightly believable if you are going to use</p>
+                            <p>The team took over our social channels and we got our evenings back. Engagement is up, the reporting is clear and every campaign has paid for itself.</p>
                             <p class="dm-person">Mohammed Fahim</p>
                             <p class="dm-role">UI/UX Designer</p>
                         </article>
@@ -910,13 +910,13 @@
                         <article class="dm-post">
                             <time datetime="2022-12-01">01 Dec 2022</time>
                             <h3>7 Best Call Recording Software Options for Your company</h3>
-                            <p class="dm-muted">Amcorper usique ac dolor nec nisi ptqe . Bulum sed uiltersc mi morbi dim puru . Lorem ipsum dolor sit amet, et postiulart…</p>
+                            <p class="dm-muted">We compared the leading tools on price, call quality and integrations so you can choose with confidence.</p>
                             <a class="dm-more" style="color:#ff5670;" href="#analysis">Read More</a>
                         </article>
                         <article class="dm-post">
                             <time datetime="2022-12-01">01 Dec 2022</time>
                             <h3>Your Guide to Awesome Automated Marketing Campaigns</h3>
-                            <p class="dm-muted">Amcorper usique ac dolor nec nisi ptqe . Bulum sed uiltersc mi morbi dim puru . Lorem ipsum dolor sit amet, et postiulart…</p>
+                            <p class="dm-muted">A practical walkthrough for planning, building and measuring campaigns that run themselves.</p>
                             <a class="dm-more" style="color:#ff5670;" href="#analysis">Read More</a>
                         </article>
                     </div>
@@ -935,7 +935,7 @@
                 <div class="dm-cta">
                     <div>
                         <h2>Get Free Marketing Analysis</h2>
-                        <p>Amet minim mallit non desnit Lorem Ipsum ast sit aliqua dolor do amet sit velit lorem ipsum velit</p>
+                        <p>Tell us about your business and we will send you a free review of your marketing with clear next steps.</p>
                     </div>
                     <a class="dm-contact" href="#signup">Contact</a>
                 </div>
